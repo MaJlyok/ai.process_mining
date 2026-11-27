@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Страница — 1" id="kuPQO0ax1YDNIc92WrO7">
+    <mxGraphModel dx="1066" dy="802" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="C4 Context: система верифицируемого анализа бизнес-процессов на базе AI-агента" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontFamily=Arial;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="40" y="12" width="900" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;font style=&quot;font-size:15px&quot;&gt;Аналитик процесса&lt;/font&gt;&lt;div style=&quot;font-size:12px&quot;&gt;[Person]&lt;/div&gt;&lt;div style=&quot;font-size:11px&quot;&gt;&lt;br&gt;Иницирует анализ прцесса, проверяет&lt;br&gt;&amp;nbsp;и подтверждает&amp;nbsp; отчёт.&lt;/div&gt;" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;align=center;verticalAlign=bottom;spacingBottom=8;fontFamily=Arial;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1" parent="1">
+          <mxGeometry x="40" y="110" width="210" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;font style=&quot;font-size:15px&quot;&gt;Владелец процесса&lt;/font&gt;&lt;div style=&quot;font-size:12px&quot;&gt;[Person]&lt;/div&gt;&lt;div style=&quot;font-size:11px&quot;&gt;&lt;br&gt;Получает и&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;оценивает&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;&amp;nbsp;отчёт&lt;/span&gt;&lt;/div&gt;" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;align=center;verticalAlign=bottom;spacingBottom=8;fontFamily=Arial;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1" parent="1">
+          <mxGeometry x="30" y="420" width="210" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;br&gt;Система верифицируемого анализа процессов на&amp;nbsp;&lt;br&gt;базе АI-агента&lt;br&gt;&lt;/font&gt;&lt;div style=&quot;font-size:12px&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:12px&quot;&gt;&lt;br&gt;Анализирует журнал процесса управления инцидентами, рассчитывает отклонения, формирует доказательный отчёт с помощью LLM и передаёт его человеку для проверки и принятия решения.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=8;strokeColor=#0E5AA7;strokeWidth=2;fontFamily=Arial;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="620" y="200" width="460" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;font style=&quot;font-size:15px&quot;&gt;ITSM&lt;/font&gt;&lt;div style=&quot;font-size:12px&quot;&gt;[External Software System]&lt;/div&gt;&lt;div style=&quot;font-size:12px&quot;&gt;&lt;br&gt;Ведёт жизненный цикл инцидентов и предоставляет журнал событий&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=8;strokeColor=#736782;strokeWidth=2;fontFamily=Arial;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="100" width="300" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;font style=&quot;font-size:15px&quot;&gt;&lt;br&gt;LLM Provider&lt;/font&gt;&lt;div style=&quot;font-size:12px&quot;&gt;[External Software System]&lt;/div&gt;&lt;div style=&quot;font-size:12px&quot;&gt;&lt;br&gt;Предоставляет языковую модель для выбора разрешённых инструментов и формирования структурированного проекта отчёта.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=8;strokeColor=#736782;strokeWidth=2;fontFamily=Arial;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="430" width="300" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;div style=&quot;width:250px;text-align:center&quot;&gt;Задаёт аналитический вопрос; проверяет доказательства; &lt;br&gt;подтверждает или уточняет отчёт&lt;div style=&quot;font-size:10px;color:#666666&quot;&gt;[Web UI]&lt;/div&gt;&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#707070;strokeWidth=1.5;fontSize=11;fontFamily=Arial;fontColor=#333333;labelBackgroundColor=#ffffff;entryX=0;entryY=0.22;" edge="1" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="230" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="250" y="230" />
+              <mxPoint x="435" y="230" />
+              <mxPoint x="435" y="255" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9" value="&lt;div style=&quot;width:240px;text-align:center&quot;&gt;Возвращает проект или верифицированный отчёт &lt;br&gt;с показателями, случаями и ограничениями&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#707070;strokeWidth=1.5;fontSize=11;fontFamily=Arial;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=0;exitY=0.42;entryX=0.865;entryY=0.979;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" source="5" target="3" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="305" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value="&lt;div style=&quot;width:230px;text-align:center&quot;&gt;Просматривает подтверждённый отчёт &lt;br&gt;и фиксирует решение&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#707070;strokeWidth=1.5;fontSize=11;fontFamily=Arial;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=0.91;exitY=0.406;entryX=0;entryY=0.72;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" source="4" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="221" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" value="&lt;div style=&quot;width:230px;text-align:center&quot;&gt;Предоставляет подтверждённые &lt;br&gt;отклонения и оценку их масштаба&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#707070;strokeWidth=1.5;fontSize=11;fontFamily=Arial;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=0;exitY=0.88;entryX=1;entryY=0.7;" edge="1" source="5" target="4" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="420" />
+              <mxPoint x="430" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" value="&lt;div style=&quot;width:250px;text-align:center&quot;&gt;Запрашивает или получает журнал событий процесса &lt;br&gt;управления инцидентами&lt;div style=&quot;font-size:10px;color:#666666&quot;&gt;[API / CSV ]&lt;/div&gt;&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#707070;strokeWidth=1.5;fontSize=11;fontFamily=Arial;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=1;exitY=0.28;entryX=0;entryY=0.55;" edge="1" source="5" target="6" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="&lt;div style=&quot;width:260px;text-align:center&quot;&gt;Передаёт обезличенные структурированные результаты инструментов&lt;br&gt;&amp;nbsp;и схему ожидаемого ответа&lt;div style=&quot;font-size:10px;color:#666666&quot;&gt;[LLM API]&lt;/div&gt;&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#707070;strokeWidth=1.5;fontSize=11;fontFamily=Arial;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=1;exitY=0.62;entryX=0;entryY=0.28;" edge="1" source="5" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1340" y="355" />
+              <mxPoint x="1340" y="489" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" value="&lt;div style=&quot;width:230px;text-align:center&quot;&gt;Возвращает структурированный проект &lt;br&gt;аналитического отчёта&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#707070;strokeWidth=1.5;fontSize=11;fontFamily=Arial;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=0;exitY=0.72;entryX=1;entryY=0.86;" edge="1" source="7" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="581" />
+              <mxPoint x="1220" y="415" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" style="endArrow=none;dashed=1;html=1;dashPattern=2 3;strokeColor=#d6b656;strokeWidth=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="850" y="480.0000000000002" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
